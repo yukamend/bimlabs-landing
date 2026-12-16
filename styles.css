@@ -39,12 +39,12 @@ nav a:hover, nav a.strong, .profiles a:hover { color: var(--ink); }
 }
 
 .side-head { display: flex; justify-content: space-between; align-items: flex-start; }
-.side-head h1 { font-size: inherit; font-weight: 500; letter-spacing: -0.01em; line-height: 1.2; }
-.side-head .muted { font-weight: 500; letter-spacing: 0.02em; margin-top: 4px; }
+.brand { font-weight: 500; letter-spacing: -0.01em; }
 
 nav { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
 
 .side-body { display: flex; flex-direction: column; gap: 20px; flex-grow: 1; }
+.side-body h1 { font-size: clamp(36px, 3.2vw, 48px); font-weight: 500; letter-spacing: -0.05em; line-height: 1.05; }
 
 .side footer { font-size: 12px; line-height: 1.6; color: var(--sub); }
 
